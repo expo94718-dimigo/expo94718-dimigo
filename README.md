@@ -20,7 +20,7 @@ public class Seungha {
 }
 ```
 
-## 🛠 Tech
+## 🛠 뚝딱뚝딱
 
 주로 이런 것들을 사용합니다.
 
